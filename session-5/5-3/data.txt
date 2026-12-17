@@ -1,0 +1,4 @@
+System started
+error: disk failure
+Network connected
+error: driver failed
